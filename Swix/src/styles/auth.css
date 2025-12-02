@@ -1,0 +1,94 @@
+/* Full page center alignment */
+.auth-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f7f9;
+}
+
+/* Card box */
+.auth-card {
+  width: 380px;
+  background: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.5s ease;
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 8px;
+  color: #222;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.auth-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs */
+.auth-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid #ddd;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.auth-form input:focus {
+  border-color: #4e8cff;
+  box-shadow: 0 0 5px rgba(78, 140, 255, 0.3);
+}
+
+/* Buttons */
+.auth-btn {
+  background: #4e8cff;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.auth-btn:hover {
+  background: #3378ff;
+  transform: translateY(-2px);
+}
+
+/* Bottom link */
+.auth-switch {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #666;
+}
+
+.auth-switch a {
+  color: #4e8cff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

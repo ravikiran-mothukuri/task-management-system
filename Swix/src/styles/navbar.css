@@ -1,0 +1,14 @@
+.navbar{
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left{
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
